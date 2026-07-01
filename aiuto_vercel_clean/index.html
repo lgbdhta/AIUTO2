@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AIUTO by Luca Grivet Brancot — high-end AI video production, cinematic generative workflows and digital storytelling." />
+  <meta property="og:title" content="AIUTO — AI Straight to the Brain" />
+  <meta property="og:description" content="A 3D interactive website concept for AIUTO, the AI video studio founded by Luca Grivet Brancot." />
+  <meta property="og:type" content="website" />
+  <title>AIUTO — AI Straight to the Brain</title>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com" />
+  <link rel="preconnect" href="https://www.youtube.com" />
+  <link rel="icon" type="image/png" href="assets/aiuto-icon.png" />
+  <link rel="apple-touch-icon" href="assets/aiuto-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <aside class="side-rail" aria-label="Studio index">
+    <span>AIUTO</span>
+    <span>VIDEO · AI · CINEMA</span>
+    <span>TORINO / WORLDWIDE</span>
+  </aside>
+
+  <main>
+    <section class="hero section" id="top" aria-label="AIUTO hero section">
+      <div class="video-stage" aria-hidden="true">
+        <div class="yt-frame active" id="ytA"></div>
+        <div class="yt-frame" id="ytB"></div>
+        <div class="video-vignette"></div>
+        <div class="fallback-motion"></div>
+      </div>
+
+      <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="AIUTO home">
+          <img class="brand-logo" src="assets/aiuto-logo.png" alt="AIUTO logo" />
+          <span class="brand-copy">AIUTO</span>
+        </a>
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#studio">Studio</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <img class="hero-logo floating-logo" src="assets/aiuto-logo.png" alt="AIUTO logo" />
+        <p class="eyebrow split-text">AI STRAIGHT TO THE BRAIN</p>
+        <h1 class="headline split-text">
+          Cinematic AI video for brands, sports and digital humans.
+        </h1>
+        <p class="hero-copy">
+          AIUTO is the full-service AI video studio founded by Luca Grivet Brancot: film craft, prompt engineering, generative VFX and next-generation production workflows built for high-resolution, ultra-realistic moving images.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary magnetic" href="mailto:info@lucagrivetbrancot.com?subject=AIUTO%20Project%20Inquiry">Start a project</a>
+          <a class="button ghost magnetic" href="https://www.youtube.com/@lucagrivetbrancot" target="_blank" rel="noreferrer">Watch channel</a>
+        </div>
+      </div>
+
+      <div class="hero-panel tilt-card" data-tilt>
+        <span class="panel-kicker">LIVE BACKGROUND</span>
+        <strong id="videoTitle">AIUTO Showreel</strong>
+        <p>Rotating YouTube visuals from Luca’s channel, layered with an interactive 3D neural field.</p>
+        <div class="palette-row" aria-label="AIUTO color palette">
+          <span style="--chip:#d46d2d"></span>
+          <span style="--chip:#bc4394"></span>
+          <span style="--chip:#7c1f60"></span>
+          <span style="--chip:#387f73"></span>
+          <span style="--chip:#74a1a9"></span>
+          <span style="--chip:#253857"></span>
+        </div>
+        <button class="panel-control" id="nextVideo" type="button">Next video</button>
+      </div>
+
+      <a class="scroll-cue" href="#work" aria-label="Scroll to work">Scroll</a>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-header">
+        <p class="eyebrow">SELECTED SYSTEM</p>
+        <h2>Not a template. A production engine.</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card tilt-card" data-tilt>
+          <span>01</span>
+          <h3>AI Commercial Films</h3>
+          <p>Short-form cinematic spots, surreal product worlds, social content, format adaptations and full creative-to-delivery workflows.</p>
+        </article>
+        <article class="work-card tilt-card" data-tilt>
+          <span>02</span>
+          <h3>Sports Content Engine</h3>
+          <p>Player likeness, uniform fidelity, logo accuracy, studio poses, alpha video, QA scoring and scalable image/video pipelines.</p>
+        </article>
+        <article class="work-card tilt-card" data-tilt>
+          <span>03</span>
+          <h3>Digital Human Talent</h3>
+          <p>Realistic AI presenters, identity-safe avatars, character sheets, voice-led concepts and believable performance design.</p>
+        </article>
+        <article class="work-card tilt-card" data-tilt>
+          <span>04</span>
+          <h3>R&D for Agencies</h3>
+          <p>Prompt formulas, model testing, creative pipelines, workflow documentation and production-ready GenAI systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section studio" id="studio">
+      <div class="orbital-wrap">
+        <div class="orbital" aria-hidden="true">
+          <div class="orbit orbit-one"><i></i></div>
+          <div class="orbit orbit-two"><i></i></div>
+          <div class="orbit orbit-three"><i></i></div>
+          <div class="core"><img src="assets/aiuto-icon.png" alt="AIUTO logo" /></div>
+        </div>
+      </div>
+      <div class="studio-copy">
+        <p class="eyebrow">THE STUDIO</p>
+        <h2>Film language first. AI second. Output always production-ready.</h2>
+        <p>
+          AIUTO connects Luca’s 20+ years of film and advertising experience with advanced AI video systems. The work lives between cinematic storytelling, synthetic media, art direction, technical QA and fast iteration.
+        </p>
+        <div class="stats">
+          <div><strong>20+</strong><span>years film craft</span></div>
+          <div><strong>4K+</strong><span>AI video direction</span></div>
+          <div><strong>360°</strong><span>creative workflow</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-header narrow">
+        <p class="eyebrow">WHAT AIUTO BUILDS</p>
+        <h2>From impossible idea to final frame.</h2>
+      </div>
+      <div class="service-stack">
+        <button class="service-row active" type="button" data-service="01">
+          <span>01</span><b>Concept & AI treatment</b><em>Cinematic scripts, visual systems, mood, references.</em>
+        </button>
+        <button class="service-row" type="button" data-service="02">
+          <span>02</span><b>Image pipeline</b><em>High-fidelity stills, identities, uniforms, products, environments.</em>
+        </button>
+        <button class="service-row" type="button" data-service="03">
+          <span>03</span><b>Video generation</b><em>Multi-shot AI films, FPV/probe-lens motion, clean backgrounds.</em>
+        </button>
+        <button class="service-row" type="button" data-service="04">
+          <span>04</span><b>Post & delivery</b><em>Upscale, edit, sound, aspect ratios, social-ready exports.</em>
+        </button>
+      </div>
+    </section>
+
+    <section class="section marquee-section" aria-label="AIUTO values">
+      <div class="marquee"><span>AI VIDEO · DIGITAL HUMANS · SPORTS PIPELINES · CINEMATIC PROMPTS · GENERATIVE VFX · BRAND FILMS ·</span></div>
+      <div class="marquee reverse"><span>NO PLASTIC AI LOOK · LOGO FIDELITY · REALISTIC MOTION · FAST ITERATION · FIXED WORKFLOWS ·</span></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div>
+        <p class="eyebrow">CONTACT</p>
+        <h2>Let’s build the next visual language.</h2>
+        <p>For brands, agencies, sports clubs, production companies and digital talent projects.</p>
+      </div>
+      <div class="contact-card tilt-card" data-tilt>
+        <a href="mailto:info@lucagrivetbrancot.com">info@lucagrivetbrancot.com</a>
+        <a href="tel:+393517094258">+39 351 709 4258</a>
+        <a href="https://www.linkedin.com/in/lucagrivetbrancot" target="_blank" rel="noreferrer">LinkedIn / Luca Grivet Brancot</a>
+        <a href="https://www.youtube.com/@lucagrivetbrancot" target="_blank" rel="noreferrer">YouTube / @lucagrivetbrancot</a>
+        <small>AIUTO di Luca Grivet Brancot · Pecetto Torinese, Italy</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="footer-brand"><img src="assets/aiuto-icon.png" alt="" /> © <span id="year"></span> AIUTO</span>
+    <span>Designed as a 3D interactive AI video studio concept.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
